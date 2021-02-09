@@ -1,0 +1,1 @@
+If an e-book is published by Liber then you can get a `LiberOnlinebokClient` for that e-book by passing it to the method `HermodsNovoClient.GetLiberOnlinebokClient(HermodsNovoEbook ebook)`.
