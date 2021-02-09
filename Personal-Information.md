@@ -1,0 +1,1 @@
+The personal information of the currently authenticated account can be retrieved by using `HermodsNovoClient.GetPersonalInformationAsync()`. To update information you simply change the property you want to change and then pass the object to `HermodsNovoClient.UpdatePersonalInformationAsync()`.
