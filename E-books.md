@@ -1,0 +1,1 @@
+The main feature right now is that you can retrieve the e-books that are connected to the authenticated account. The e-books use the model `HermodsNovoEbook` and they are retrieved using the method `HermodsNovoClient.GetEbooksAsync()`.
